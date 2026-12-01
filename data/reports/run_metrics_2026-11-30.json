@@ -1,0 +1,98 @@
+{
+  "as_of_date": "2026-11-30",
+  "n_eligible": 456,
+  "n_scored": 912,
+  "total_minutes": 64.9,
+  "actions_limit_minutes": 350,
+  "limit_used_share": 0.185,
+  "seconds_per_eligible_ticker": 8.53,
+  "stage_seconds": {
+    "universe": 3050.6,
+    "prefetch": 595.1,
+    "fundamentals": 34.5,
+    "piotroski_sloan": 0.6,
+    "catalysts_prices_regime_sector": 65.0,
+    "candidates": 112.4,
+    "scoring_rotation": 7.7,
+    "kap_panels": 11.6,
+    "report_dispatch": 13.7
+  },
+  "valid_metric_count": {
+    "4": 846,
+    "3": 34,
+    "2": 22,
+    "1": 6,
+    "0": 4
+  },
+  "value_coverage": {
+    "all_4_share": 0.9276,
+    "ge_2_share": 0.989,
+    "none_share": 0.0044
+  },
+  "provider": {
+    "fast_info": {
+      "provider_calls": 804,
+      "empty_share": 0.2139,
+      "mean_s": 9.793,
+      "max_s": 34.37,
+      "total_s": 7873.8,
+      "cache_hit_share": 0.7393
+    },
+    "info": {
+      "provider_calls": 631,
+      "empty_share": 1.0,
+      "mean_s": 2.924,
+      "max_s": 29.47,
+      "total_s": 1845.1,
+      "cache_hit_share": 0.42
+    },
+    "dividends": {
+      "provider_calls": 456,
+      "empty_share": 0.3114,
+      "mean_s": 0.0,
+      "max_s": 0.0,
+      "total_s": 0.0,
+      "cache_hit_share": 0.6667
+    },
+    "history": {
+      "provider_calls": 805,
+      "empty_share": 0.2137,
+      "mean_s": 3.025,
+      "max_s": 20.54,
+      "total_s": 2434.9,
+      "cache_hit_share": 0.6299
+    },
+    "history_adj": {
+      "provider_calls": 458,
+      "empty_share": 0.0,
+      "mean_s": 1.731,
+      "max_s": 4.06,
+      "total_s": 792.9,
+      "cache_hit_share": 0.6657
+    },
+    "news": {
+      "provider_calls": 456,
+      "empty_share": 1.0,
+      "mean_s": 0.0,
+      "max_s": 0.0,
+      "total_s": 0.0,
+      "cache_hit_share": 0.6667
+    },
+    "earnings_dates": {
+      "provider_calls": 456,
+      "empty_share": 1.0,
+      "mean_s": 0.0,
+      "max_s": 0.01,
+      "total_s": 0.0,
+      "cache_hit_share": 0.5
+    },
+    "quarterly_statements": {
+      "provider_calls": 422,
+      "empty_share": 0.0047,
+      "mean_s": 0.835,
+      "max_s": 2.03,
+      "total_s": 352.3,
+      "cache_hit_share": 0.5116
+    }
+  }
+}
